@@ -122,11 +122,11 @@ python earthquake_prediction.py
 ```
 earthquake-prediction/
 │
-├── 📓 Earthquake_prediction.ipynb    # Complete implementation
-├── 🖼️ paste-2.txt                   # Training visualization
-├── 📊 paste-3.txt                   # Performance plots  
+├── 📓 Earthquake_prediction.ipynb   # Complete implementation
+├── 🖼️ paste-2.jpg                   # Training visualization
+├── 📊 paste-3.jpg                   # Performance plots  
 ├── 📖 README.md                     # This file
-└── 🔧 requirements.txt              # Dependencies (optional)
+└── 🔧 trained_phasenet_model.pth    # Deep Learning model
 ```
 
 ---
