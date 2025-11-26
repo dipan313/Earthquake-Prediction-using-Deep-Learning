@@ -26,7 +26,7 @@
 
 ## 📖 **Overview**
 
-This cutting-edge earthquake prediction system harnesses the power of **deep learning** and **seismological expertise** to detect P and S wave arrivals with unprecedented accuracy. Built on the robust SeismoBench framework and trained on extensive real-world seismic data, this project represents the convergence of AI and geophysics.
+This cutting-edge earthquake prediction system empowers the power of **deep learning** and **seismological expertise** to detect P and S wave arrivals with unprecedented accuracy. Built on the robust SeismoBench framework and trained on extensive real-world seismic data, this project represents the convergence of AI and geophysics.
 
 ### 🌟 **Key Features**
 
